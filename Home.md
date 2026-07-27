@@ -1,4 +1,5 @@
 # GNU/Linux
+<img width="1452" height="932" alt="d_merge_wsl" src="https://github.com/user-attachments/assets/53bf1ecb-8990-4aca-a12e-45943018c21b" />
 
 The author does not use GNU/Linux as their primary environment, but the application has been tested on Kali Linux under WSL.
 
